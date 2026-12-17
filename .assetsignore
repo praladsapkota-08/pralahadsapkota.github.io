@@ -1,0 +1,14 @@
+.git
+.vscode
+.wrangler
+.assetsignore
+.gitignore
+wrangler.jsonc
+CNAME
+CLOUDFLARE_DEPLOYMENT_GUIDE.md
+SEO_OPTIMIZATION_GUIDE.md
+assets/background.png
+assets/neuron_bg_clean.png
+.env
+.env.*
+.DS_Store

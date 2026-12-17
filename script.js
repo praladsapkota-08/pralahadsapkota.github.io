@@ -3,67 +3,93 @@
    ============================================================ */
 
 /* ── Loader ─────────────────────────────────────────────────── */
-window.addEventListener('load', () => {
+let loaderHidden = false;
+function hideLoader() {
+  if (loaderHidden) return;
+  loaderHidden = true;
   const loader = document.getElementById('loader');
-  // Give loader a moment to be seen, then hide
-  setTimeout(() => {
-    loader.classList.add('hidden');
-    // Trigger initial hero animations
-    document.querySelectorAll('.hero .reveal-up').forEach((el, i) => {
-      const delay = parseInt(el.dataset.delay || 0);
-      setTimeout(() => el.classList.add('visible'), delay + 200);
-    });
-  }, 1400);
+  if (loader) loader.classList.add('hidden');
+  document.querySelectorAll('.hero .reveal-up').forEach(el => {
+    const delay = parseInt(el.dataset.delay || 0, 10);
+    setTimeout(() => el.classList.add('visible'), delay + 200);
+  });
+}
+
+window.addEventListener('load', () => {
+  setTimeout(hideLoader, 1400);
 });
 
-/* ── Custom Cursor ──────────────────────────────────────────── */
+// Fallback in case a third-party font or asset delays window.load
+document.addEventListener('DOMContentLoaded', () => {
+  setTimeout(hideLoader, 2500);
+});
+
+/* ── Custom Cursor (desktop fine-pointer only) ──────────────── */
 const cursor = document.getElementById('cursor');
 const cursorFollower = document.getElementById('cursor-follower');
-let mouseX = 0, mouseY = 0;
-let followerX = 0, followerY = 0;
+const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-document.addEventListener('mousemove', e => {
-  mouseX = e.clientX;
-  mouseY = e.clientY;
-  cursor.style.left = mouseX + 'px';
-  cursor.style.top = mouseY + 'px';
-});
+if (cursor && cursorFollower && hasFinePointer) {
+  let mouseX = 0, mouseY = 0;
+  let followerX = 0, followerY = 0;
+  let cursorActivated = false;
 
-// Smooth follower with RAF
-function animateFollower() {
-  followerX += (mouseX - followerX) * 0.12;
-  followerY += (mouseY - followerY) * 0.12;
-  cursorFollower.style.left = followerX + 'px';
-  cursorFollower.style.top = followerY + 'px';
-  requestAnimationFrame(animateFollower);
+  document.addEventListener('mousemove', e => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+    if (!cursorActivated) {
+      cursorActivated = true;
+      followerX = mouseX;
+      followerY = mouseY;
+      cursor.classList.add('active');
+      cursorFollower.classList.add('active');
+    }
+    cursor.style.left = mouseX + 'px';
+    cursor.style.top = mouseY + 'px';
+  });
+
+  // Smooth follower with RAF
+  function animateFollower() {
+    followerX += (mouseX - followerX) * 0.12;
+    followerY += (mouseY - followerY) * 0.12;
+    cursorFollower.style.left = followerX + 'px';
+    cursorFollower.style.top = followerY + 'px';
+    requestAnimationFrame(animateFollower);
+  }
+  animateFollower();
+
+  // Cursor scale on hover
+  document.querySelectorAll('a, button, .project-card, .contact-card').forEach(el => {
+    el.addEventListener('mouseenter', () => {
+      cursor.style.transform = 'translate(-50%, -50%) scale(2.5)';
+      cursorFollower.style.transform = 'translate(-50%, -50%) scale(1.4)';
+    });
+    el.addEventListener('mouseleave', () => {
+      cursor.style.transform = 'translate(-50%, -50%) scale(1)';
+      cursorFollower.style.transform = 'translate(-50%, -50%) scale(1)';
+    });
+  });
 }
-animateFollower();
-
-// Cursor scale on hover
-document.querySelectorAll('a, button, .project-card, .contact-card').forEach(el => {
-  el.addEventListener('mouseenter', () => {
-    cursor.style.transform = 'translate(-50%, -50%) scale(2.5)';
-    cursorFollower.style.transform = 'translate(-50%, -50%) scale(1.4)';
-  });
-  el.addEventListener('mouseleave', () => {
-    cursor.style.transform = 'translate(-50%, -50%) scale(1)';
-    cursorFollower.style.transform = 'translate(-50%, -50%) scale(1)';
-  });
-});
 
 /* ── Hero Canvas — Particle Grid ───────────────────────────── */
 const heroCanvas = document.getElementById('hero-canvas');
-const hCtx = heroCanvas.getContext('2d');
+const hCtx = heroCanvas ? heroCanvas.getContext('2d') : null;
 let particles = [];
 let animFrameId;
+let lastCanvasWidth = 0;
 
-function resizeHeroCanvas() {
-  heroCanvas.width = heroCanvas.offsetWidth;
+function resizeHeroCanvas(force = false) {
+  if (!heroCanvas) return;
+  const nextWidth = heroCanvas.offsetWidth;
+  if (!force && nextWidth === lastCanvasWidth) return;
+  lastCanvasWidth = nextWidth;
+  heroCanvas.width = nextWidth;
   heroCanvas.height = heroCanvas.offsetHeight;
   initParticles();
 }
 
 function initParticles() {
+  if (!heroCanvas) return;
   particles = [];
   const count = Math.floor((heroCanvas.width * heroCanvas.height) / 10000);
   for (let i = 0; i < count; i++) {
@@ -79,6 +105,7 @@ function initParticles() {
 }
 
 function drawParticles() {
+  if (!hCtx || !heroCanvas) return;
   hCtx.clearRect(0, 0, heroCanvas.width, heroCanvas.height);
 
   // Connections
@@ -120,13 +147,17 @@ function drawParticles() {
   animFrameId = requestAnimationFrame(drawParticles);
 }
 
-resizeHeroCanvas();
-drawParticles();
-window.addEventListener('resize', () => {
-  cancelAnimationFrame(animFrameId);
-  resizeHeroCanvas();
+if (heroCanvas && hCtx) {
+  resizeHeroCanvas(true);
   drawParticles();
-});
+  window.addEventListener('resize', () => {
+    if (heroCanvas.offsetWidth !== lastCanvasWidth) {
+      cancelAnimationFrame(animFrameId);
+      resizeHeroCanvas(true);
+      drawParticles();
+    }
+  });
+}
 
 /* ── Sticky Navbar ──────────────────────────────────────────── */
 const nav = document.getElementById('nav');
@@ -233,7 +264,8 @@ const heroStats = document.querySelector('.hero-stats');
 if (heroStats) statsObserver.observe(heroStats);
 
 /* ── Footer year ────────────────────────────────────────────── */
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 /* ── Active nav link highlighting ───────────────────────────── */
 const sections = document.querySelectorAll('section[id]');

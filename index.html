@@ -6,37 +6,46 @@
 
   <!-- ═══ PRIMARY SEO ═══ -->
   <title>Pralahad Sapkota | AI Engineer &amp; ML Developer Nepal</title>
-  <meta name="description" content="Pralahad Sapkota (also known as Pralad Sapkota or Pri) — AI Engineer and Machine Learning Developer from Nepal. Specializing in deep learning, Python, data science, and AWS cloud deployment." />
-  <meta name="keywords" content="Pralahad Sapkota, Pralad Sapkota, Pri Sapkota, Pri, AI Engineer Nepal, Machine Learning Nepal, Python Developer Nepal, data scientist Nepal, deep learning Nepal, NEPSE prediction, Tribhuvan University computer engineering" />
+  <meta name="description" content="Pralahad Sapkota (Pralad Sapkota) — AI Engineer &amp; ML Developer from Nepal specializing in deep learning, Python, NLP, computer vision, and AWS deployment." />
+  <meta name="keywords" content="Pralahad Sapkota, Pralad Sapkota, Pri Sapkota, Pri, AI Engineer Nepal, Machine Learning Nepal, Python Developer Nepal, data scientist Nepal, deep learning Nepal, Tribhuvan University computer engineering" />
   <meta name="author" content="Pralahad Sapkota" />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0a0a0a" />
   <link rel="canonical" href="https://pralahadsapkota.com.np/" />
 
   <!-- ═══ GOOGLE SITE VERIFICATION ═══ -->
   <!-- After getting code from Google Search Console, uncomment + replace: -->
   <!-- <meta name="google-site-verification" content="YOUR_CODE_HERE" /> -->
-   <meta name="google-site-verification" content="2HCmbs4FJI67bJnXmsnT548i1qVeD0QX2WjS4YTdw_Q" />
+  <meta name="google-site-verification" content="2HCmbs4FJI67bJnXmsnT548i1qVeD0QX2WjS4YTdw_Q" />
 
   <!-- ═══ OPEN GRAPH ═══ -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://pralahadsapkota.com.np/" />
-  <meta property="og:title" content="Pralahad Sapkota | AI Engineer &amp; ML Developer" />
-  <meta property="og:description" content="Pralahad Sapkota (Pralad Sapkota) — AI Engineer from Nepal building ML-powered applications, deep learning models, and data science solutions." />
+  <meta property="og:title" content="Pralahad Sapkota | AI Engineer &amp; ML Developer Nepal" />
+  <meta property="og:description" content="Pralahad Sapkota (Pralad Sapkota) — AI Engineer from Nepal building ML-powered applications, deep learning models, computer vision, and data science solutions." />
   <meta property="og:image" content="https://pralahadsapkota.com.np/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Pralahad Sapkota — AI Engineer &amp; Machine Learning Developer Portfolio" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Pralahad Sapkota Portfolio" />
 
   <!-- ═══ TWITTER CARD ═══ -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://pralahadsapkota.com.np/" />
-  <meta name="twitter:title" content="Pralahad Sapkota | AI Engineer" />
-  <meta name="twitter:description" content="AI Engineer and ML Developer from Nepal. Building intelligent systems with Python, PyTorch and AWS." />
+  <meta name="twitter:title" content="Pralahad Sapkota | AI Engineer &amp; ML Developer Nepal" />
+  <meta name="twitter:description" content="AI Engineer and ML Developer from Nepal. Building intelligent systems with Python, PyTorch, YOLOv8, LangChain, and AWS." />
   <meta name="twitter:image" content="https://pralahadsapkota.com.np/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="Pralahad Sapkota — AI Engineer &amp; Machine Learning Developer Portfolio" />
 
-  <!-- ═══ FONTS ═══ -->
+  <!-- ═══ FAVICON & FONTS ═══ -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700;800&family=Cabinet+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@300,400,500,700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -55,7 +64,7 @@
   </div>
 
   <!-- Navigation -->
-  <nav class="nav" id="nav">
+  <nav class="nav" id="nav" aria-label="Primary navigation">
     <div class="nav-inner">
       <a href="#home" class="nav-logo">
         <span class="nav-logo-bracket">[</span>PS<span class="nav-logo-bracket">]</span>
@@ -78,7 +87,7 @@
   </nav>
 
   <!-- Mobile menu -->
-  <div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
     <a href="#about" class="mobile-link">About</a>
     <a href="#skills" class="mobile-link">Skills</a>
     <a href="#projects" class="mobile-link">Projects</a>
@@ -87,6 +96,7 @@
     <a href="assets/pralahad_sapkota_CV.pdf" class="mobile-link" download>Resume ↓</a>
   </div>
 
+  <main>
   <!-- HERO -->
   <section id="home" class="hero">
     <canvas id="hero-canvas"></canvas>
@@ -106,6 +116,7 @@
           <span>ML models</span>
           <span>data pipelines</span>
           <span>smart systems</span>
+          <span aria-hidden="true">AI-powered apps</span>
         </div>
       </div>
       <p class="hero-desc reveal-up" data-delay="300">
@@ -339,7 +350,7 @@
               <li>Streamlit caching for optimized model loading performance</li>
             </ul>
             <div class="project-links">
-              <a href="https://github.com/praladsapkota-08/langchain_tutorial/tree/main/chatbot" target="_blank" class="project-link">
+              <a href="https://github.com/praladsapkota-08/langchain_tutorial/tree/main/chatbot" target="_blank" rel="noopener noreferrer" class="project-link">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
                 GitHub
               </a>
@@ -367,7 +378,7 @@
               <li>ONNX export for cross-platform deployment</li>
             </ul>
             <div class="project-links">
-              <a href="https://github.com/praladsapkota-08/football_player_detection_using_yolov8" target="_blank" class="project-link">
+              <a href="https://github.com/praladsapkota-08/football_player_detection_using_yolov8" target="_blank" rel="noopener noreferrer" class="project-link">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
                 GitHub
               </a>
@@ -381,10 +392,10 @@
           <div class="project-card-header">
             <span class="project-card-icon">📱</span>
             <div class="project-card-links">
-              <a href="https://spamdetectionpralad.streamlit.app" target="_blank" title="Live Demo">
+              <a href="https://spamdetectionpralad.streamlit.app" target="_blank" rel="noopener noreferrer" title="Live Demo" aria-label="Spam SMS Detection Live Demo">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
-              <a href="https://github.com/praladsapkota-08/spam_detection" target="_blank" title="GitHub">
+              <a href="https://github.com/praladsapkota-08/spam_detection" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="Spam SMS Detection GitHub Repository">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
               </a>
             </div>
@@ -398,10 +409,10 @@
           <div class="project-card-header">
             <span class="project-card-icon">💳</span>
             <div class="project-card-links">
-              <a href="https://creditcardfrauddetection-n7uexdtyuikdqjhm4f3jxq.streamlit.app/" target="_blank" title="Live Demo">
+              <a href="https://creditcardfrauddetection-n7uexdtyuikdqjhm4f3jxq.streamlit.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" aria-label="Credit Card Fraud Detection Live Demo">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
-              <a href="https://github.com/praladsapkota-08/regression" target="_blank" title="GitHub">
+              <a href="https://github.com/praladsapkota-08/credit_card_fraud_detection" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="Credit Card Fraud Detection GitHub Repository">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
               </a>
             </div>
@@ -415,10 +426,10 @@
           <div class="project-card-header">
             <span class="project-card-icon">🧬</span>
             <div class="project-card-links">
-              <a href="https://strokeprediction08.streamlit.app/" target="_blank" title="Live Demo">
+              <a href="https://strokeprediction08.streamlit.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" aria-label="Stroke Risk Prediction Live Demo">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
-              <a href="https://github.com/praladsapkota-08/stroke_prediction" target="_blank" title="GitHub">
+              <a href="https://github.com/praladsapkota-08/stroke_prediction" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="Stroke Risk Prediction GitHub Repository">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
               </a>
             </div>
@@ -432,7 +443,7 @@
           <div class="project-card-header">
             <span class="project-card-icon">📰</span>
             <div class="project-card-links">
-              <a href="https://github.com/praladsapkota-08/text_classification_bbc_news" target="_blank" title="GitHub">
+              <a href="https://github.com/praladsapkota-08/text_classification_bbc_news" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="BBC News Text Classification GitHub Repository">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
               </a>
             </div>
@@ -446,7 +457,7 @@
           <div class="project-card-header">
             <span class="project-card-icon">📚</span>
             <div class="project-card-links">
-              <a href="https://github.com/praladsapkota-08/computer_vision_practice" target="_blank" title="GitHub">
+              <a href="https://github.com/praladsapkota-08/kitab-hut" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="Kitab-Hut Web Platform GitHub Repository">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
               </a>
             </div>
@@ -459,11 +470,6 @@
         <div class="project-card reveal-up" data-delay="200">
           <div class="project-card-header">
             <span class="project-card-icon">🔒</span>
-            <div class="project-card-links">
-              <a href="https://github.com/praladsapkota-08/pytorch_practice" target="_blank" title="GitHub">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-              </a>
-            </div>
           </div>
           <h3>Fence-Alert Intrusion Detection</h3>
           <p>ML-powered security system achieving 92% detection accuracy with a personalized recommendation engine based on behavioral patterns.</p>
@@ -581,27 +587,27 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           </div>
           <div>
-            <h4>Email</h4>
+            <h3>Email</h3>
             <span>sapkotapralad10@gmail.com</span>
           </div>
           <div class="contact-arrow">→</div>
         </a>
-        <a href="https://linkedin.com/in/pralahad-sapkota" target="_blank" class="contact-card reveal-up" data-delay="100">
+        <a href="https://linkedin.com/in/pralahad-sapkota" target="_blank" rel="noopener noreferrer" class="contact-card reveal-up" data-delay="100">
           <div class="contact-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
           </div>
           <div>
-            <h4>LinkedIn</h4>
+            <h3>LinkedIn</h3>
             <span>pralahad-sapkota</span>
           </div>
           <div class="contact-arrow">→</div>
         </a>
-        <a href="https://github.com/praladsapkota-08" target="_blank" class="contact-card reveal-up" data-delay="200">
+        <a href="https://github.com/praladsapkota-08" target="_blank" rel="noopener noreferrer" class="contact-card reveal-up" data-delay="200">
           <div class="contact-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
           </div>
           <div>
-            <h4>GitHub</h4>
+            <h3>GitHub</h3>
             <span>praladsapkota-08</span>
           </div>
           <div class="contact-arrow">→</div>
@@ -616,6 +622,7 @@
       </div>
     </div>
   </section>
+  </main>
 
   <!-- FOOTER -->
   <footer class="footer">
@@ -625,8 +632,8 @@
       </span>
       <span class="footer-copy">© <span id="year"></span> Pralahad Sapkota. Built with ♥ in Nepal.</span>
       <div class="footer-links">
-        <a href="https://linkedin.com/in/pralahad-sapkota" target="_blank">LinkedIn</a>
-        <a href="https://github.com/praladsapkota-08" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/pralahad-sapkota" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/praladsapkota-08" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="mailto:sapkotapralad10@gmail.com">Email</a>
       </div>
     </div>
@@ -636,23 +643,95 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Pralahad Sapkota",
-    "alternateName": ["Pralad Sapkota", "Pri Sapkota", "Pri"],
-    "url": "https://pralahadsapkota.com.np",
-    "email": "sapkotapralad10@gmail.com",
-    "jobTitle": "AI Engineer",
-    "description": "AI Engineer and Machine Learning Developer from Nepal. Specializing in deep learning, Python, data science, and AWS cloud deployment.",
-    "knowsAbout": ["Machine Learning", "Deep Learning", "Python", "Data Science", "AWS", "Computer Vision", "NLP", "PyTorch"],
-    "nationality": "Nepali",
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Tribhuvan University",
-      "address": "Nepal"
-    },
-    "sameAs": [
-      "https://linkedin.com/in/pralahad-sapkota",
-      "https://github.com/praladsapkota-08"
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://pralahadsapkota.com.np/#person",
+        "name": "Pralahad Sapkota",
+        "alternateName": ["Pralad Sapkota", "Pri Sapkota", "Pri"],
+        "url": "https://pralahadsapkota.com.np/",
+        "image": "https://pralahadsapkota.com.np/assets/og-image.png",
+        "email": "mailto:sapkotapralad10@gmail.com",
+        "jobTitle": "AI Engineer & Machine Learning Developer",
+        "description": "AI Engineer and Machine Learning Developer from Nepal. Specializing in deep learning, Python, NLP, computer vision, data science, and AWS cloud deployment.",
+        "knowsAbout": [
+          "Machine Learning",
+          "Deep Learning",
+          "Python",
+          "Data Science",
+          "AWS",
+          "AWS SageMaker",
+          "Computer Vision",
+          "YOLOv8",
+          "NLP",
+          "LangChain",
+          "PyTorch",
+          "Scikit-learn",
+          "XGBoost",
+          "Streamlit",
+          "FastAPI"
+        ],
+        "nationality": {
+          "@type": "Country",
+          "name": "Nepal"
+        },
+        "homeLocation": {
+          "@type": "Country",
+          "name": "Nepal"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Tribhuvan University",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "NP"
+            }
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "Sagarmatha Engineering College",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "NP"
+            }
+          }
+        ],
+        "sameAs": [
+          "https://linkedin.com/in/pralahad-sapkota",
+          "https://github.com/praladsapkota-08"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://pralahadsapkota.com.np/#website",
+        "url": "https://pralahadsapkota.com.np/",
+        "name": "Pralahad Sapkota Portfolio",
+        "description": "Portfolio of Pralahad Sapkota — AI Engineer and Machine Learning Developer from Nepal.",
+        "publisher": {
+          "@id": "https://pralahadsapkota.com.np/#person"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://pralahadsapkota.com.np/#profilepage",
+        "url": "https://pralahadsapkota.com.np/",
+        "name": "Pralahad Sapkota | AI Engineer & ML Developer Nepal",
+        "isPartOf": {
+          "@id": "https://pralahadsapkota.com.np/#website"
+        },
+        "mainEntity": {
+          "@id": "https://pralahadsapkota.com.np/#person"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://pralahadsapkota.com.np/assets/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "dateModified": "2026-12-17"
+      }
     ]
   }
   </script>
